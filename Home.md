@@ -1,6 +1,7 @@
-Welcome to the La-Mota wiki!
+Proyecto: MediPlants
 
-Integrantes:
+## Integrantes:
+
 * Jhonatan Espejo: Diseñador
 * Andres Villadiego: Diseñador
 * Samuel Marquez: Documentador
