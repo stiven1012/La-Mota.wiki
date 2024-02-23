@@ -4,5 +4,5 @@ Integrantes:
 * Jhonatan Espejo: Diseñador
 * Andres Villadiego: Diseñador
 * Samuel Marquez: Documentador
-* Mateo Piedrahita: Administrador
+* Mateo Piedrahita: Programador
 * Stiven Betancur: Administrador
